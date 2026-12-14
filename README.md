@@ -12,7 +12,7 @@
 
 ## When do customers spend the most?
 
-![Hourly sales in thousands of dollars. The three highest hours start at 8, 9 and 10 a.m.](hourly-sales.png)
+![Hourly sales by product category peak at 10 a.m., with coffee and tea contributing the largest shares.](images/hourly-by-category.webp)
 
 Each bar combines sales for that hour across the six-month period. The 10 a.m. bar covers 10:00 through 10:59 a.m. and totals $88,673.39. The chart shows revenue, so the next staffing check is to compare order counts, wait times and actual hours open by location.
 
@@ -30,13 +30,15 @@ Hell's Kitchen led in total sales. Lower Manhattan had the fewest rows but the h
 
 Coffee generated $269,952.45 and tea generated $196,405.95. Together they accounted for **66.7%** of sales. Check stock for both categories before opening and use hourly unit quantities to set replenishment levels.
 
+![Monthly sales dipped in February and then climbed each month through June 2023.](images/monthly-sales.webp)
+
 Monthly sales rose from $81,677.74 in January to $166,485.88 in June, an increase of **103.8%**. February was the lowest month at $76,145.19. Compare sales per open day and split growth into unit volume and price changes before using June as a forecast.
 
 ## Method and validation
 
 I used pandas to check missing values, combine transaction dates and times, and calculate sales as quantity multiplied by unit price. I grouped sales by store, date, weekday, month, hour, product category and product type. Matplotlib and Seaborn show the resulting patterns.
 
-The store, weekday, month, product category and hourly tables in the saved notebook all reconcile to $698,812.33. The chart and CSV here were derived from the notebook’s hourly store table. The original Excel workbook is distributed separately through Kaggle.
+The store, weekday, month, product category and hourly tables in the saved notebook all reconcile to $698,812.33. Both charts come from my original notebook analysis. The downloadable CSV summarizes hourly sales by store. The original Excel workbook is distributed separately through Kaggle.
 
 ## Run the analysis
 
